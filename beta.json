@@ -1,0 +1,11 @@
+{
+    "version":  "1.0.0-beta.2",
+    "notes":  "Trizone Studio : enregistrement, clips rétroactifs et direct réunis sur une seule page ; caméra virtuelle ; filtres audio par piste ; panneaux sur plusieurs écrans. Version bêta.",
+    "pub_date":  "2026-12-28T04:35:52Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQlhacW1jQW5XZ2lvMXJRNVRpYWtjVGhNV1IxQWRsa2dpZGtHSGZNYWp0c0R6SE9OWGhiWGZXZmoxS3UvWEJwbGZNdXlOK1pRclowaW5GVUdOMUFwZlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMyNTUyCWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMC4wLWJldGEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS4yCnFUSmV6UkpqL0llbHZ5VDZmYzkwam5lcjlacGFScHlCblV4Ym0wVDFvMlVBUk5BWmxNaHVNeGVJZEpSU3lXRUpYRHkwa3Q1TkQrSWx6ZklUSmVUK0J3PT0K",
+                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.0.0-beta.2/Trizone.Creator_1.0.0-beta.2_x64-setup.exe"
+                                         }
+                  }
+}
