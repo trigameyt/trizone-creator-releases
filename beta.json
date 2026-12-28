@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.0-beta.3",
-    "notes":  "Studio à la manière d\u0027OBS (grand aperçu, cinq panneaux, mixeur vertical), scènes sans capture implicite de l\u0027écran, centre Trizone AI (assistant, outils, modèles, surveillance), nouvelle bibliothèque de clips (favoris, albums, étiquettes, corbeille, découpage, import). Détails : CHANGELOG.",
-    "pub_date":  "2026-12-28T07:43:18Z",
+    "version":  "1.0.0-beta.4",
+    "notes":  "Trizone Creator 1.0.0-beta.4 (bêta)\n\n- Studio : nouveau menu « + » des sources avec 19 types (captures audio, écran, fenêtre, jeu, webcam, caméra du téléphone, image, diaporama, navigateur, couleur, média, texte, scène imbriquée, groupe, chat, alertes, sous-titres IA), nom, propriétés et aperçu avant ajout.\n- Redimensionnement corrigé : le contenu suit exactement le cadre ; 8 poignées, proportions par défaut, Maj libre, Alt recadrage, Ctrl sans aimant, guides, rotation, retournements, plusieurs sources, transformation précise.\n- Tailles réelles des sources (verticales comprises) dans l\u0027aperçu et la sortie.\n- Bibliothèque : déplacement d\u0027un fichier encore ouvert plus patient.\n\nRestent à valider à la main : Chrome, Lunar Client, webcam réelle et tests de capture d\u0027écran.",
+    "pub_date":  "2026-12-28T10:22:59Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQmUwSjRPYklpOTNKWUNHNXRHdStFVThISENNTmpXRE5TTllUSGVxTmtGdFRlY0ZyUWIvTjg4M01DdnNUS213N3VQN2ljV0RtMFozS3NacW8weVNRZVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQzNzk4CWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMC4wLWJldGEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS4zCnFJM0gwVnFwRFhPOG9ZZGo5ZmlnUUl0bkhmcUk2aXEzU05URFQ4LzducEJWZFcvcllseWdNQVM0MXkvYTJ1TVpvQ2RsaGtvN3d2c21Ta1hnYXkwdEJ3PT0K",
-                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.0.0-beta.3/Trizone.Creator_1.0.0-beta.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQlhXaXYwNmxSZlF1bjlNZllsT3JudjJNM0hseE0rTmhWY1Q4MmVtUlAvVWdFbVhhMnF4V1FLQ3JOODhuUVNnUXFGRW1BOVU2QTQ3VGVrS1NaOEdUdHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUzMzc5CWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMC4wLWJldGEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS40CnhqNjE1dmhuanJTVkV1SHV1NGJhU0JjZG5ROWVTTTVEbms2QnRmRTI2ZzRYZkEweXRXZ3poVzRCWnNUSnYyT1JTSHBPVERmcEkyakt3K0pKWThidUJBPT0K",
+                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.0.0-beta.4/Trizone.Creator_1.0.0-beta.4_x64-setup.exe"
                                          }
                   }
 }
