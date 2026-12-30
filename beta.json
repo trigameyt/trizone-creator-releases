@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.0-beta.8",
-    "notes":  "Trizone Creator 1.0.0-beta.8 (bêta)\n\nJeux détectés tout seuls, toutes les sources audio du PC, et un nouvel installateur.\n\n- Mise à jour depuis la notification : « Installer maintenant » ou « Plus tard », progression, signature vérifiée. Jamais pendant un enregistrement, un direct ou un export.\n- Installateur Windows aux couleurs de Trizone Creator. Projets et réglages conservés.\n- Mixeur : son du PC, sorties, micros et chaque programme, même silencieux, chacun sur sa piste.\n- Jeux : Minecraft, Lunar Client, Roblox, jeux Steam et autres reconnus à leur lancement. La capture peut démarrer et s\u0027arrêter avec le jeu, sans jamais filmer le Bureau à sa place. Réglages par jeu et ajout manuel.\n- Mes clips : catégorie « Jeux », et en tête de page le jeu détecté, l\u0027état de la capture, le raccourci et la durée, modifiables sur place.\n- Une seule page « Montage » : bibliothèque de projets, puis éditeur.\n\nVérifié rapidement, hors écran et avec un jeu d\u0027essai.\nReste à valider avant la 1.0 stable : vrais jeux et effet sur leurs images par seconde, vraie installation par-dessus une version existante, direct, webcam, caméra virtuelle et Android.",
-    "pub_date":  "2026-12-29T13:32:37Z",
+    "version":  "1.0.0-beta.9",
+    "notes":  "En direct, des images se perdaient en continu quand une piste son était silencieuse (micro muet, PC sans son) : c\u0027est corrigé.",
+    "pub_date":  "2026-12-30T02:10:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQlVZNHVzdDYrN3hpSm9haWFleGhFRk1sOGF3c0pReEh3Z21QVktkREhucVZzWnM0ZVN2NDg5YzNrbVZNcWNGNThrbWE4d0lzdU9NRUtjMzFua0s1ZUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUxMTU3CWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMC4wLWJldGEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS44CmhKOUpFK1VZSXJpaHVIZlVGdm1RRyt4by9jSVhRVm9vRnNJMEFRblVjR09zTlVyV1QvYU1KR0FMalRiSXc0all6dVg4S21WTUU4L2xFU2E0ajU1cUJRPT0K",
-                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.0.0-beta.8/Trizone.Creator_1.0.0-beta.8_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQldLaUtwRGxtdjBRc1MwTnJaYXZRSzBpbUt3SHBJeXAzUlFSVnMvR1FiL2VoVzlPU0ppM1Azd2FYbzhmSjZaeUVoTW5lcjN1UFhLTG1XVk0zWVRGeWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk2NjUzCWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMC4wLWJldGEuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS45ClRQTmdYNThtV1RnWHBUZzRCZk10SzMrSWV2MGh5M3IxY3d3aFRGK2MvUHBOSnhxVGRpWHY4NVduYnpXUWd5eHFPRVJBdWw0QW9wbllRajdPcFhZL0NRPT0K",
+                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.0.0-beta.9/Trizone.Creator_1.0.0-beta.9_x64-setup.exe"
                                          }
                   }
 }
