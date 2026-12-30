@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.0-beta.9",
-    "notes":  "En direct, des images se perdaient en continu quand une piste son était silencieuse (micro muet, PC sans son) : c\u0027est corrigé.",
-    "pub_date":  "2026-12-30T02:10:53Z",
+    "version":  "1.1.0-beta.2",
+    "notes":  "Jeux en fenêtre filmés sans barre de titre ni bordures, lecteur de clips et Paramètres refaits, nouvelle bibliothèque, éditeur réorganisé, extensions et thèmes. Vos réglages, projets et clips sont gardés.",
+    "pub_date":  "2026-12-30T22:27:27Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQldLaUtwRGxtdjBRc1MwTnJaYXZRSzBpbUt3SHBJeXAzUlFSVnMvR1FiL2VoVzlPU0ppM1Azd2FYbzhmSjZaeUVoTW5lcjN1UFhLTG1XVk0zWVRGeWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk2NjUzCWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMC4wLWJldGEuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS45ClRQTmdYNThtV1RnWHBUZzRCZk10SzMrSWV2MGh5M3IxY3d3aFRGK2MvUHBOSnhxVGRpWHY4NVduYnpXUWd5eHFPRVJBdWw0QW9wbllRajdPcFhZL0NRPT0K",
-                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.0.0-beta.9/Trizone.Creator_1.0.0-beta.9_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQlVjbklzNmdWbUVzR2VTVGEwbjZSMk5FVFNpcTQ0MW16M1NsQjFOV1d3Y2MrZFpEVkJKcUsrREtpdndZL0dMZFNXWXh0NmNUQWptWU5QUlRUczliZmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY5NjQ3CWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMS4wLWJldGEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAtYmV0YS4yCm5CdFRKTzNFSkNQa2R1cU1GNmQrU3N5akhZS2tQbmIzdVNPVHBKdi9SSE43NVhBOTVPMXlkVFZOZ2U3N3VmZkp6SGI2TjNFSXQyMW5SNFl3SFF5Z0JBPT0K",
+                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.1.0-beta.2/Trizone.Creator_1.1.0-beta.2_x64-setup.exe"
                                          }
                   }
 }
