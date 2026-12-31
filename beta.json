@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.0-beta.3",
-    "notes":  "Clips dans tous les jeux sans réglage, overlay en jeu à composer, chat Twitch et YouTube par-dessus le jeu, messages immédiats, extensions faciles à créer. Vos réglages, projets et clips sont gardés.",
-    "pub_date":  "2026-12-31T03:18:11Z",
+    "version":  "1.1.0-beta.4",
+    "notes":  "Un clip n\u0027affiche que sa vidéo dans l\u0027éditeur, menu du clic droit, son détaché en pistes nommées, vraies formes d\u0027onde, effets sonores bien moins forts, clips qui démarrent tout seuls avec le jeu. Vos réglages, projets et clips sont gardés.",
+    "pub_date":  "2026-12-31T07:26:31Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQlFiU1VtaDBxbU9mUkMxaVgzaUpNdGZLYlFTcXZ3dDNzUDlNQTFaNzQ2Kyt1WDRwWnM4bDQ2Zis4bGpYVzZHYnI4OElaNXIveTVsc0RWR2FrN2RkaFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3MDkxCWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMS4wLWJldGEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAtYmV0YS4zCjI4bjJPOFlTdTVRVUZaWkc0OE5sM3U4ZG0zbE4vQW0vM083MytKOExHM1FEWEZCWmk1aTgvcmttM0tjZVppVkVEV0czSEVkUVROT2JLQlRRazhFWURBPT0K",
-                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.1.0-beta.3/Trizone.Creator_1.1.0-beta.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQlphakgzS2tLZnRmZnRzbldGd2RWQ0pnamJ1WVBodWJKOUloV25FWENjSFM1UmtJZThIYy9mUVJoQytUbFA2QjF1SHRMWkx6MGE4bkFrWTF0VzNWYkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAxOTkxCWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMS4wLWJldGEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAtYmV0YS40Ck8wNURYdHltTXBPdjRyWnozOGpybmhnTmNFVjA1cVZUbmZxQnpzRGJUMG5hRG1saytCdEd2K3B6ei9IRHExQlJSMGI0K1pwcHNVSTZmWm5vRlN0NERnPT0K",
+                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.1.0-beta.4/Trizone.Creator_1.1.0-beta.4_x64-setup.exe"
                                          }
                   }
 }
