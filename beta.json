@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.0-beta.2",
-    "notes":  "Jeux en fenêtre filmés sans barre de titre ni bordures, lecteur de clips et Paramètres refaits, nouvelle bibliothèque, éditeur réorganisé, extensions et thèmes. Vos réglages, projets et clips sont gardés.",
-    "pub_date":  "2026-12-30T22:27:27Z",
+    "version":  "1.1.0-beta.3",
+    "notes":  "Clips dans tous les jeux sans réglage, overlay en jeu à composer, chat Twitch et YouTube par-dessus le jeu, messages immédiats, extensions faciles à créer. Vos réglages, projets et clips sont gardés.",
+    "pub_date":  "2026-12-31T03:18:11Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQlVjbklzNmdWbUVzR2VTVGEwbjZSMk5FVFNpcTQ0MW16M1NsQjFOV1d3Y2MrZFpEVkJKcUsrREtpdndZL0dMZFNXWXh0NmNUQWptWU5QUlRUczliZmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY5NjQ3CWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMS4wLWJldGEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAtYmV0YS4yCm5CdFRKTzNFSkNQa2R1cU1GNmQrU3N5akhZS2tQbmIzdVNPVHBKdi9SSE43NVhBOTVPMXlkVFZOZ2U3N3VmZkp6SGI2TjNFSXQyMW5SNFl3SFF5Z0JBPT0K",
-                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.1.0-beta.2/Trizone.Creator_1.1.0-beta.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1A0anFwRU5nQlFiU1VtaDBxbU9mUkMxaVgzaUpNdGZLYlFTcXZ3dDNzUDlNQTFaNzQ2Kyt1WDRwWnM4bDQ2Zis4bGpYVzZHYnI4OElaNXIveTVsc0RWR2FrN2RkaFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3MDkxCWZpbGU6VHJpem9uZS5DcmVhdG9yXzEuMS4wLWJldGEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAtYmV0YS4zCjI4bjJPOFlTdTVRVUZaWkc0OE5sM3U4ZG0zbE4vQW0vM083MytKOExHM1FEWEZCWmk1aTgvcmttM0tjZVppVkVEV0czSEVkUVROT2JLQlRRazhFWURBPT0K",
+                                             "url":  "https://github.com/trigameyt/trizone-creator-releases/releases/download/v1.1.0-beta.3/Trizone.Creator_1.1.0-beta.3_x64-setup.exe"
                                          }
                   }
 }
